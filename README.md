@@ -69,13 +69,3 @@ I enjoy building projects, learning new technologies, and improving my skills in
 ## <img src="https://cdn.jsdelivr.net/gh/lucide-icons/lucide/icons/bar-chart-3.svg" width="18"/> GitHub Stats
 
 </div>
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sean-Pace-Rota&theme=tokyonight" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sean-Pace-Rota&theme=tokyonight" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sean-Pace-Rota&theme=tokyonight" />
-
-</p>
