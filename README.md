@@ -63,9 +63,3 @@ I enjoy building projects, learning new technologies, and improving my skills in
 </a>
 
 </p>
-
-<div align="center">
-
-## <img src="https://cdn.jsdelivr.net/gh/lucide-icons/lucide/icons/bar-chart-3.svg" width="18"/> GitHub Stats
-
-</div>
